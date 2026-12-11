@@ -96,8 +96,6 @@ npm install @capgo/capacitor-speech-synthesis
 npx cap sync
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -106,6 +104,8 @@ npx cap sync
 - [`@capgo/capacitor-speech-recognition`](https://github.com/Cap-go/capacitor-speech-recognition) ([docs](https://capgo.app/docs/plugins/speech-recognition/)) — On-device speech-to-text with live partial results and push-to-talk controls. Input counterpart to `capacitor-speech-synthesis`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
