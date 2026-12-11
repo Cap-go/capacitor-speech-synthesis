@@ -21,7 +21,7 @@ import org.json.JSONException;
 @CapacitorPlugin(name = "SpeechSynthesis")
 public class SpeechSynthesisPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
     private TextToSpeech tts;
     private int utteranceIdCounter = 0;
     private boolean ttsInitialized = false;
